@@ -21,6 +21,6 @@ You will see a list of commits. These are the changes that have happened in the 
 
 * Click on ``Create pull request``
 
-Note that this pull request is from original to forked repository. Awesome now your repository is up to date with all the changes of SOHW/Blogs. Everytime when you send a Pull Request, make sure that everything is synced.
+Note that this pull request is from original to forked repository. Awesome now your repository is up to date with all the changes of SOHW/Blogs. Everytime when you send a Pull Request, make sure that everything is synced. Now you are all set to send a PR!! 🏅 💯   
 
-Hurray!! Now you are ready to send a PR!! 🏅 💯   
+Huge thanks to [Stack Overflow](https://stackoverflow.com/questions/20984802/how-can-i-keep-my-fork-in-sync-without-adding-a-separate-remote/21131381#21131381) for images!!
